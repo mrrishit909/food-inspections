@@ -1,0 +1,24 @@
+{
+  "gradient boosting": {
+    "auc": 0.6080394726611724,
+    "pr_auc": 0.29734331925143354,
+    "top20_recall": 0.2805668016194332,
+    "top20_fail_rate": 0.31847426470588236
+  },
+  "logistic regression": {
+    "auc": 0.6123336750681765,
+    "pr_auc": 0.30450875122281995,
+    "top20_recall": 0.2854251012145749,
+    "top20_fail_rate": 0.3239889705882353
+  },
+  "rule: failed last time, then high risk": {
+    "auc": 0.5385714729317359,
+    "pr_auc": 0.25313122987252246,
+    "top20_recall": 0.24473684210526317,
+    "top20_fail_rate": 0.27780330882352944
+  },
+  "leaky: lifetime fail share (uses the future)": {
+    "auc": 0.81150537528287,
+    "pr_auc": 0.5268236223650714
+  }
+}

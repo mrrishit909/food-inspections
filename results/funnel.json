@@ -1,0 +1,8 @@
+{
+  "inspections downloaded (Jul 2017 - Sep 2026)": 163288,
+  "canvass inspections with pass/fail result": 67070,
+  "train: 2019-2023": 34594,
+  "test: Jan 2024 - Sep 2026": 21759,
+  "fail rate train": 0.25302075504422733,
+  "fail rate test": 0.22703249230203593
+}

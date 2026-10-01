@@ -1,0 +1,6 @@
+last_result,n,fail_rate,predicted
+Fail,158,0.2405,0.2686
+Pass,15794,0.2153,0.2479
+Pass w/ Conditions,3728,0.2854,0.2905
+first seen,148,0.1824,0.2371
+no result,1931,0.2123,0.2249

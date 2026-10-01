@@ -1,0 +1,33 @@
+{
+  "gradient boosting": {
+    "failures": 4940,
+    "mean_days_actual": 29.390283400809718,
+    "mean_days_reordered": 24.495546558704454,
+    "days_sooner": 4.894736842105264,
+    "share_in_first_half_actual": 0.501417004048583,
+    "share_in_first_half_reordered": 0.6230769230769231
+  },
+  "logistic regression": {
+    "failures": 4940,
+    "mean_days_actual": 29.390283400809718,
+    "mean_days_reordered": 24.33744939271255,
+    "days_sooner": 5.052834008097168,
+    "share_in_first_half_actual": 0.501417004048583,
+    "share_in_first_half_reordered": 0.6194331983805668
+  },
+  "rule: failed last time, then high risk": {
+    "failures": 4940,
+    "mean_days_actual": 29.390283400809718,
+    "mean_days_reordered": 27.706882591093116,
+    "days_sooner": 1.683400809716602,
+    "share_in_first_half_actual": 0.501417004048583,
+    "share_in_first_half_reordered": 0.534008097165992
+  },
+  "random order (average of 20)": {
+    "mean_days_actual": 29.390283400809714,
+    "mean_days_reordered": 29.367327935222676,
+    "days_sooner": -0.01923076923076774,
+    "share_in_first_half_actual": 0.5014170040485831,
+    "share_in_first_half_reordered": 0.49900809716599187
+  }
+}

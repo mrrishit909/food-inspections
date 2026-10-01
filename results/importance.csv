@@ -1,0 +1,16 @@
+feature,auc_drop,sd
+mean_violations,0.059,0.0035
+zip,0.0121,0.0026
+prior_fail_share,0.0057,0.0003
+facility,0.0044,0.0005
+days_since_last,0.0036,0.001
+prior_fails,0.0033,0.0004
+days_since_canvass,0.002,0.001
+last_result,0.0018,0.0004
+last_violations,0.0011,0.0004
+risk,0.0002,0.0001
+month,-0.0,0.0008
+prior_inspections,-0.0,0.0002
+complaints_365,-0.0001,0.0001
+prior_conditions_share,-0.0004,0.0002
+years_known,-0.0017,0.0008
